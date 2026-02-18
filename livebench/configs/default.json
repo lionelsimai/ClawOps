@@ -1,0 +1,29 @@
+{
+  "clawops": {
+    "simulation": {
+      "total_days": 30,
+      "iterations_per_day": 8
+    },
+    "economic": {
+      "initial_balance": 100,
+      "token_pricing": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0
+      },
+      "holding_cost_per_day": 0.01,
+      "stockout_penalty_mult": 1.5,
+      "order_margin_range": [
+        0.1,
+        0.35
+      ]
+    },
+    "task_types": [
+      "procurement",
+      "inventory_forecast",
+      "vendor_negotiation",
+      "logistics_planning",
+      "process_optimization",
+      "demand_analysis"
+    ]
+  }
+}
